@@ -1,0 +1,10 @@
+# Keep data, local reports and generated artifacts out of the public repository.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/requirements-fetch.txt
+!/valuation/
+!/valuation/*.py
+!/tests/
+!/tests/*.py
