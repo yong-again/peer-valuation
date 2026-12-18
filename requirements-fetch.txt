@@ -1,0 +1,3 @@
+-r requirements.txt
+finance-datareader==0.9.208
+requests==2.34.2
